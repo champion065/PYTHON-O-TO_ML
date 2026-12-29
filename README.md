@@ -10,4 +10,5 @@ Follow the lessons in this order:
 6. [Numbers](Numbers.py)
 7. [Python Casting](Python%20Casting.py)
 8. [Strings](Strings.py)
-9. [Ml(House Prediction  📚)](Ml%28House%20prediction%29.py)
+9. [Boolean](Boolean.py)
+10. [Machine Learning: House Prediction](Ml%28House%20prediction%29.py)
