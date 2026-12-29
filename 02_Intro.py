@@ -1,4 +1,6 @@
-# This is the first python Code file for This Python Journey 
+# Introduction to Python
+
+# This is the first python Code file for This Python Journey
 # Python is a popular programming language. It was created by Guido van Rossum, and released in 1991.
 
 # It is used for:
