@@ -10,7 +10,7 @@
 x = 10
 print(float(x))  # 10.0
 
-# Float to Integer
+# Float to Integer   
 y = 5.8
 print(int(y))    # 5
 
