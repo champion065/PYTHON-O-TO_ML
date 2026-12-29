@@ -1,4 +1,4 @@
-# Python Learning Path
+# Machine Learning Roadmap
 
 Follow the lessons in this order:
 
@@ -9,4 +9,5 @@ Follow the lessons in this order:
 5. [Data Types](DataTypes.py)
 6. [Numbers](Numbers.py)
 7. [Python Casting](Python%20Casting.py)
-8. [Ml(House Prediction  📚)](Ml%28House%20prediction%29.py)
+8. [Strings](Strings.py)
+9. [Ml(House Prediction  📚)](Ml%28House%20prediction%29.py)
