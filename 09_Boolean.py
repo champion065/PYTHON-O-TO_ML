@@ -13,7 +13,7 @@
 # empty strings, and empty lists are considered False, 
 # while most other values are considered True
 
-
+  
 # ==========================================
 # 1. PYTHON BOOLEAN
 # ==========================================
