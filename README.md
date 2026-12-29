@@ -1,4 +1,4 @@
-# Python Learning Path
+# Machine Learning Roadmap
 
 Follow the lessons in this order:
 
