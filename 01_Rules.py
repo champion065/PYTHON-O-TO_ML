@@ -1,3 +1,5 @@
+# Rules In Python (Dont Skip It before Working)
+
 '''# 🐍 10 Essential Python Rules Every Beginner Should Know
 
 Python is beginner-friendly, but there are some important rules every programmer should understand before moving towards advanced programming.
