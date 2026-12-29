@@ -13,7 +13,7 @@ data={
 df=pd.DataFrame(data)
 
 #features
-X=df[['Area','Bedrooms']]
+X=df[['Area','Bedrooms']]  
 
 #Target
 Y=df['Price']
