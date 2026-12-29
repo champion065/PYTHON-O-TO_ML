@@ -1,6 +1,5 @@
-# variables in python
 
-# VARIABLES is the basically data container which is used to store the data in it.
+# VARIABLES is the basically data container which is used to store the data in it. 
 
 x="How kind are you Hamza  "
 name="Shalimar group of companies "
@@ -10,7 +9,7 @@ print(name)
 
 '''Case-Sensitive
 Variable names are case-sensitive.'''
-
+  
 a = 4
 A = "Sally"
 print(a)

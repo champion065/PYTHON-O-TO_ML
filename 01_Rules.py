@@ -7,7 +7,7 @@ Python is beginner-friendly, but there are some important rules every programmer
 Here are 10 fundamental Python rules with simple examples.
 
 ---
-
+  
 ## 1. Python is Case-Sensitive
 
 Python treats uppercase and lowercase letters differently.
