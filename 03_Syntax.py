@@ -7,7 +7,7 @@
 
 print("Hello, World!") #Its for  the output of the program to the console. It is used to display information
 HAMZA=input("Enter your name: ") # its for the input of the program from the console. It is used to get information from the user
-
+  
    
 
 '''Some Rules for the Begginers 
