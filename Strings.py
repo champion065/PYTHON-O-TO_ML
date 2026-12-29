@@ -10,7 +10,10 @@
 # their characters, but we can create a new string using methods like replace(). 
 # String Concatenation means joining two or more strings using the + operator. 
 # String Formatting is used to insert variables into a string using f-strings, 
-# such as f"My name is {name}". Escape Characters are special characters used with a backslash (\) to perform special functions, such as \n for a new line and \t for a tab space. String Methods are built-in Python functions used to perform different operations on strings, such as upper(), lower(), strip(), replace(), capitalize() and split().
+# such as f"My name is {name}". Escape Characters are special characters used with a backslash
+#(\) to perform special functions, such as \n for a new line and \t for a tab space.
+#String Methods are built-in Python functions used to perform different operations on strings,
+#such as upper(), lower(), strip(), replace(), capitalize() and split().
                                                                                               
 
 
