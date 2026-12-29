@@ -8,4 +8,5 @@ Follow the lessons in this order:
 4. [Variables](Variables.py)
 5. [Data Types](DataTypes.py)
 6. [Numbers](Numbers.py)
-7. [Ml(House Prediction  📚)](Ml%28House%20prediction%29.py)
+7. [Python Casting](Python%20Casting.py)
+8. [Ml(House Prediction  📚)](Ml%28House%20prediction%29.py)
