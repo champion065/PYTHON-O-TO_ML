@@ -11,7 +11,7 @@ Here are 10 fundamental Python rules with simple examples.
 Python treats uppercase and lowercase letters differently.
 
 **Example:**
-
+   
 ```python'''
 
 name = "Hamza"
