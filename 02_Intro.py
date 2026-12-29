@@ -8,7 +8,7 @@
 # mathematics,
 # system scripting.
 
-
+   
 '''Why Python?
 Python works on different platforms (Windows, Mac, Linux, Raspberry Pi, etc).
 Python has a simple syntax similar to the English language.
