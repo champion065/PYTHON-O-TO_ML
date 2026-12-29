@@ -8,7 +8,7 @@
 # web development (server-side),
 # software development,
 # mathematics,
-# system scripting.
+# system scripting.  
 
    
 '''Why Python?
