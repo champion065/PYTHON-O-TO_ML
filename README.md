@@ -10,6 +10,6 @@ Follow the lessons in this order:
 6. [Numbers](06_Numbers.py)
 7. [Python Casting](07_Python_Casting.py)
 8. [Strings](08_Strings.py)
-9. [Boolean](09_Boolean.py)
+9. [Boolean](09_Boolean.py)\n
 10.[Operators](10_Operators.py)
-11.[Machine Learning: House Prediction](10_Ml_House_Prediction.py)
+   
