@@ -1,4 +1,4 @@
-# Machine Learning Roadmap
+# MACHINE LEARNING ROADMAP 🎯
 
 Follow the lessons in this order:
 
