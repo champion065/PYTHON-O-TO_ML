@@ -10,6 +10,5 @@ Follow the lessons in this order:
 6. [Numbers](06_Numbers.py)
 7. [Python Casting](07_Python_Casting.py)
 8. [Strings](08_Strings.py)
-9. [Boolean](09_Boolean.py)\n
-10.[Operators](10_Operators.py)
-   
+9. [Boolean](09_Boolean.py)
+10. [Operators](10_Operators.py)
