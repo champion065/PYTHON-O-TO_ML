@@ -12,3 +12,4 @@ Follow the lessons in this order:
 8. [Strings](08_Strings.py)
 9. [Boolean](09_Boolean.py)
 10. [Operators](10_Operators.py)
+11. [Lists](11_Lists.py)
